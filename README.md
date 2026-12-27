@@ -8,3 +8,5 @@ https://www.clien.net/service/board/cm_mac/16717601
 
 # make-KakaoTalkDev-for-mac
 make KakaoTalkDev for mac
+
+[makeKakaoTalkDev 소개 · cola16](https://dev.cola16.app/#kakao-dev)
